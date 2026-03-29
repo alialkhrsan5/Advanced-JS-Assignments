@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Advanced JS Task 2</title>
+    <style>
+        .highlight { background-color: #ffeb3b; }
+        dialog { padding: 20px; }
+        table { width: 100%; border-collapse: collapse; }
+        th, td { border: 1px solid #ddd; padding: 8px; }
+    </style>
+</head>
+<body>
+    <h1>Metropolian Ravintolat</h1>
+
+    <nav>
+        <button id="sodexo">Sodexo</button>
+        <button id="compass">Compass Group</button>
+        <button id="reset">Näytä kaikki</button>
+    </nav>
+
+    <table>
+        <thead>
+            <tr>
+                <th>Ravintola</th>
+                <th>Yhtiö</th>
+            </tr>
+        </thead>
+        <tbody id="target"></tbody>
+    </table>
+
+    <dialog id="modal">
+        <div id="info"></div>
+        <button id="close-modal">Sulje</button>
+    </dialog>
+
+    <script src="main.js" type="module"></script>
+</body>
+</html>

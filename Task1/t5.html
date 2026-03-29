@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <title>Recap 5 - Ravintola-API</title>
+    <style>
+        body { font-family: sans-serif; padding: 20px; }
+        .highlight { background-color: #ffeb3b; font-weight: bold; }
+        dialog { padding: 20px; border-radius: 10px; border: 1px solid #ccc; width: 400px; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ddd; padding: 12px; text-align: left; }
+        tr:hover { cursor: pointer; background: #f9f9f9; }
+        #close-modal { margin-top: 20px; padding: 10px; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <h1>Metropolian Ravintolat</h1>
+    <table>
+        <thead>
+            <tr><th>Ravintola</th><th>Osoite</th></tr>
+        </thead>
+        <tbody id="target"></tbody>
+    </table>
+
+    <dialog id="modal">
+        <div id="info"></div>
+        <button id="close-modal">Sulje</button>
+    </dialog>
+
+    <script src="main.js" type="module"></script>
+</body>
+</html>
